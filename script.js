@@ -1,44 +1,44 @@
 // Sample product data for all categories
 const products = {
     makeup: [
-        { id: 1, name: 'Velvet Lipstick', price: 28.99, rating: 4.8, image: '💄', category: 'makeup', featured: true },
-        { id: 2, name: 'Eyeshadow Palette', price: 45.99, rating: 4.9, image: '👁️', category: 'makeup', featured: true },
-        { id: 3, name: 'Mascara Pro', price: 22.99, rating: 4.7, image: '💫', category: 'makeup' },
-        { id: 4, name: 'Blush Powder', price: 19.99, rating: 4.6, image: '🌸', category: 'makeup' },
-        { id: 5, name: 'Foundation SPF', price: 38.99, rating: 4.8, image: '💄', category: 'makeup', featured: true },
-        { id: 6, name: 'Eyeliner Liquid', price: 16.99, rating: 4.5, image: '✏️', category: 'makeup' },
+        { id: 1, name: 'Velvet Lipstick', price: 28.99, rating: 4.8, image: 'https://images.ctfassets.net/wlke2cbybljx/6XI9EhsgaQUk7MrRQ36RBq/90ba8abc151694089e48ba85399378b5/Velvet-Underground-2-Lid-Off-Packshot__1_.png?bg=rgb%3Affffff&fm=png', category: 'makeup', featured: true, badge: 'New Addition!' },
+        { id: 2, name: 'Eyeshadow Palette', price: 45.99, rating: 4.9, image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn4CEhGiGNFLRlQGNHE1GsYs_1wI_MLv0vtCbzS0ICdg&s=10', category: 'makeup', featured: true },
+        { id: 3, name: 'Mascara Pro', price: 22.99, rating: 4.7, image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmzjKJlKLOShytFAvbUQFLZQq31ypx_aBhDPFV0v7UtA&s=10', category: 'makeup' },
+        { id: 4, name: 'Blush Powder', price: 19.99, rating: 4.6, image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgmutVnQQztk7YJJ65bggQQszXVHdKlxzC5kSEa6F1Dg&s=10', category: 'makeup', badge: 'New Addition!' },
+        { id: 5, name: 'Foundation SPF', price: 38.99, rating: 4.8, image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRviK2lV6AXJdYKjOdLm_WLNlO7WDkeum3Wmxejdy0vA&s=10', category: 'makeup', featured: true },
+        { id: 6, name: 'Eyeliner Liquid', price: 16.99, rating: 4.5, image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKxhPtwO6HVpocGSjgsKw_CxTEKzotHGCpcK6tmcZnFA&s=10', category: 'makeup', badge: 'Out of Stock!' },
     ],
     skincare: [
-        { id: 7, name: 'Moisturizing Cream', price: 52.99, rating: 4.9, image: '✨', category: 'skincare', featured: true },
-        { id: 8, name: 'Vitamin C Serum', price: 39.99, rating: 4.8, image: '🧪', category: 'skincare', featured: true },
-        { id: 9, name: 'Face Cleanser', price: 24.99, rating: 4.7, image: '🧴', category: 'skincare' },
-        { id: 10, name: 'Night Mask', price: 34.99, rating: 4.8, image: '🎭', category: 'skincare' },
-        { id: 11, name: 'Sunscreen SPF 50', price: 29.99, rating: 4.6, image: '☀️', category: 'skincare', featured: true },
-        { id: 12, name: 'Eye Cream', price: 45.99, rating: 4.7, image: '👁️', category: 'skincare' },
+        { id: 7, name: 'Moisturizing Cream', price: 52.99, rating: 4.9, image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-T4ZidDGHVxvbdaAl_Z78DizIXjTiKj0mgcCc9UJ7WQ&s=10', category: 'skincare', featured: true, badge: 'New Addition!' },
+        { id: 8, name: 'Vitamin C Serum', price: 39.99, rating: 4.8, image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUlGoI8Q7o9HWDUf9Kx4gccEgF9IK6hwPLeizLt5UZ6Q&s=10', category: 'skincare', featured: true },
+        { id: 9, name: 'Face Cleanser', price: 24.99, rating: 4.7, image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_52Zta6aKc46NHHTfJjVJq0ZaC_1aq_TaoUcxt_7OrA&s=10', category: 'skincare' },
+        { id: 10, name: 'Night Mask', price: 34.99, rating: 4.8, image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ73NoQxuV-qrFTv_JRUm8C5sFx1MeDrME_CNDCeX5bhA&s=10', category: 'skincare', badge: 'New Addition!' },
+        { id: 11, name: 'Sunscreen SPF 50', price: 29.99, rating: 4.6, image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMWNbxoaw3UKTz0znFqP-XUpXBaQBk5DlGh1h1EFYvKw&s=10', category: 'skincare', featured: true },
+        { id: 12, name: 'Eye Cream', price: 45.99, rating: 4.7, image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLub4441valSEbqUTnbPcbM9WstgDP0ToHU1tKndC3xQ&s=10', category: 'skincare' },
     ],
     clothing: [
-        { id: 13, name: 'Silk Blouse Pink', price: 89.99, rating: 4.8, image: '👔', category: 'clothing', featured: true },
-        { id: 14, name: 'Casual Tee', price: 39.99, rating: 4.6, image: '👕', category: 'clothing' },
-        { id: 15, name: 'Elegant Dress', price: 149.99, rating: 4.9, image: '👗', category: 'clothing', featured: true },
-        { id: 16, name: 'Denim Jeans', price: 79.99, rating: 4.7, image: '👖', category: 'clothing' },
-        { id: 17, name: 'Cardigan Sweater', price: 69.99, rating: 4.8, image: '🧶', category: 'clothing', featured: true },
-        { id: 18, name: 'Leather Jacket', price: 199.99, rating: 4.9, image: '🧥', category: 'clothing' },
+        { id: 13, name: 'Silk Blouse Pink', price: 89.99, rating: 4.8, image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8BPwGKyaxqKXzhDpQCX9qOA_HpyDm7Jde-9d1j1C9vA&s=10', category: 'clothing', featured: true, badge: 'New Addition!' },
+        { id: 14, name: 'Casual Tee', price: 39.99, rating: 4.6, image: 'https://fogessentialsshorts.co.uk/wp-content/uploads/2026/04/Essentials-Classic-T-shirt.jpg', category: 'clothing' },
+        { id: 15, name: 'Elegant Dress', price: 149.99, rating: 4.9, image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGDuQU-60hrczNoiGgSoFENd8BS7O_rhg32kivgl0ShQ&s=10', category: 'clothing', featured: true },
+        { id: 16, name: 'Denim Jeans', price: 79.99, rating: 4.7, image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJFsud2pAPIsNR3x4HuUJ2e8DAsYQQQO7vpa3uLxUjag&s=10', category: 'clothing', badge: 'Out of Stock!' },
+        { id: 17, name: 'Cardigan Sweater', price: 69.99, rating: 4.8, image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFn5d5Xpu3YZrBVAUCUG3lzXkb3RYxtVreGuBrohQtfA&s=10', category: 'clothing', featured: true },
+        { id: 18, name: 'Leather Jacket', price: 199.99, rating: 4.9, image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRuUZ4ohgb56PnsJJwtlIaRG7yS6ELNhGEJzec2dLC5OQ&s=10', category: 'clothing' },
     ],
     jewelry: [
-        { id: 19, name: 'Diamond Ring', price: 299.99, rating: 5.0, image: '💎', category: 'jewelry', featured: true },
-        { id: 20, name: 'Pearl Necklace', price: 129.99, rating: 4.9, image: '⛓️', category: 'jewelry', featured: true },
-        { id: 21, name: 'Gold Bracelet', price: 189.99, rating: 4.8, image: '💍', category: 'jewelry' },
-        { id: 22, name: 'Stud Earrings', price: 69.99, rating: 4.7, image: '💎', category: 'jewelry' },
-        { id: 23, name: 'Vintage Brooch', price: 82.99, rating: 4.6, image: '✨', category: 'jewelry' },
-        { id: 24, name: 'Ankle Bracelet', price: 45.99, rating: 4.5, image: '⛓️', category: 'jewelry', featured: true },
+        { id: 19, name: 'Diamond Ring', price: 299.99, rating: 5.0, image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzDeLQz3WKfJKaA-n5QUJkIuS_2uYMMEm-Ng5lnYq8Xw&s=10', category: 'jewelry', featured: true, badge: 'New Addition!' },
+        { id: 20, name: 'Pearl Necklace', price: 129.99, rating: 4.9, image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgYMTDl7MK0HSHDWx2dY6DQ8RfXBuT5h3WDJnEgHPZbw&s=10', category: 'jewelry', featured: true, imageClass: 'product-image--compact' },
+        { id: 21, name: 'Gold Bracelet', price: 189.99, rating: 4.8, image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgUClZZaImfIbppwwCFdbRzpHVznsFZxB52bgrz6zS_w&s=10', category: 'jewelry' },
+        { id: 22, name: 'Stud Earrings', price: 69.99, rating: 4.7, image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1Ib4o6LuOlJiGVL1xB6eWiavBB7tOlizTjNceoenL0A&s=10', category: 'jewelry', badge: 'Out of Stock!' },
+        { id: 23, name: 'Vintage Brooch', price: 82.99, rating: 4.6, image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZH4m1C6GH-g0Ud7mm-H2vNhaBFuasE3beyi0npt2Piw&s=10', category: 'jewelry', imageClass: 'product-image--compact' },
+        { id: 24, name: 'Ankle Bracelet', price: 45.99, rating: 4.5, image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYOXKXAPLBw1eIw_G7wYIK2WWnQdMgXBemtMr6Ch3Zew&s=10', category: 'jewelry', featured: true },
     ],
     perfumes: [
-        { id: 25, name: 'Rose Garden', price: 79.99, rating: 4.9, image: '🌹', category: 'perfumes', featured: true },
-        { id: 26, name: 'Lavender Dream', price: 64.99, rating: 4.8, image: '💜', category: 'perfumes', featured: true },
-        { id: 27, name: 'Vanilla Bliss', price: 59.99, rating: 4.7, image: '🌸', category: 'perfumes' },
-        { id: 28, name: 'Ocean Breeze', price: 69.99, rating: 4.8, image: '🌊', category: 'perfumes', featured: true },
-        { id: 29, name: 'Floral Essence', price: 84.99, rating: 4.9, image: '🌺', category: 'perfumes' },
-        { id: 30, name: 'Exotic Musk', price: 89.99, rating: 4.6, image: '✨', category: 'perfumes' },
+        { id: 25, name: 'Rose Garden', price: 79.99, rating: 4.9, image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbrFOZSA8ldoCjPn-V-nZ8lyffswAViQBpQpmjPgkagQ&s=10', category: 'perfumes', featured: true, badge: 'New Addition!' },
+        { id: 26, name: 'Lavender Dreams', price: 64.99, rating: 4.8, image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4sCXPt5HRtrvy8-dA77peCPrjkI0d3xASYcDDxw06Wg&s=10', category: 'perfumes', featured: true },
+        { id: 27, name: 'Vanilla Bliss', price: 59.99, rating: 4.7, image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3AxaLi6Yy5MzHwW1UNQVCPZqf4n0zqbLBT8d3acC8Rg&s=10', category: 'perfumes', imageClass: 'product-image--compact', badge: 'New Addition!' },
+        { id: 28, name: 'Ocean Breeze', price: 69.99, rating: 4.8, image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdQovSX4AC5SuDMKC4pe_hFs_eiXVqgmMDxjR997XJLw&s=10', category: 'perfumes', featured: true, imageClass: 'product-image--compact' },
+        { id: 29, name: 'Floral Essence', price: 84.99, rating: 4.9, image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSu3WTFo584lyDB1403QWXmwyBF_qguyF8WKrQ1XF65aQ&s=10', category: 'perfumes' },
+        { id: 30, name: 'Exotic Musk', price: 89.99, rating: 4.6, image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ0BnucvhvuZEqYZlN8E6_kkV9mhPJmu7blfBbAdEWBg&s=10', category: 'perfumes' },
     ]
 };
 
@@ -56,6 +56,11 @@ document.addEventListener('DOMContentLoaded', () => {
     loadCartFromStorage();
     loadWishlistFromStorage();
     updateCounts();
+
+    const checkoutBtn = document.querySelector('.checkout-btn');
+    if (checkoutBtn) {
+        checkoutBtn.addEventListener('click', handleCheckout);
+    }
 });
 
 // ========== INITIALIZATION ==========
@@ -103,13 +108,19 @@ function renderBestSellers() {
 function createProductCard(product) {
     const isInCart = cart.some(item => item.id === product.id);
     const isInWishlist = wishlist.some(item => item.id === product.id);
+    const imageClass = product.imageClass ? ` ${product.imageClass}` : '';
+    const imageMarkup = isImageUrl(product.image)
+        ? `<img src="${product.image}" alt="${product.name}" loading="lazy">`
+        : `<span>${product.image}</span>`;
+    const badgeMarkup = product.badge ? `<div class="product-badge ${product.badge === 'Out of Stock!' ? 'badge-out' : ''}">${product.badge}</div>` : '';
     
     return `
         <div class="product-card" data-product-id="${product.id}">
-            <div class="product-image">
-                ${product.image}
+            <div class="product-image${imageClass}">
+                ${imageMarkup}
             </div>
             <div class="product-info">
+                ${badgeMarkup}
                 <div class="product-name">${product.name}</div>
                 <div class="product-rating">
                     <span class="rating-stars">${getStarRating(product.rating)}</span>
@@ -127,6 +138,10 @@ function createProductCard(product) {
             </div>
         </div>
     `;
+}
+
+function isImageUrl(value) {
+    return typeof value === 'string' && /^(https?:\/\/|data:)/i.test(value);
 }
 
 function getStarRating(rating) {
@@ -171,6 +186,7 @@ function addToCart(productId, event) {
     updateCounts();
     renderCart();
     updateProductUI();
+    triggerActionPop(event, '🛒');
     showNotification(`${product.name} added to cart!`);
 }
 
@@ -227,6 +243,20 @@ function updateCartTotal() {
     document.getElementById('cartTotal').textContent = `$${total.toFixed(2)}`;
 }
 
+function triggerActionPop(event, icon) {
+    const button = event.currentTarget;
+    button.classList.add('is-bouncing');
+    setTimeout(() => button.classList.remove('is-bouncing'), 550);
+
+    const pop = document.createElement('div');
+    pop.className = 'action-pop';
+    pop.textContent = icon;
+    pop.style.left = `${event.clientX || window.innerWidth / 2}px`;
+    pop.style.top = `${event.clientY || 120}px`;
+    document.body.appendChild(pop);
+    setTimeout(() => pop.remove(), 800);
+}
+
 // ========== WISHLIST FUNCTIONALITY ==========
 function toggleWishlistItem(productId, event) {
     event.preventDefault();
@@ -248,6 +278,7 @@ function toggleWishlistItem(productId, event) {
     updateCounts();
     renderWishlist();
     updateProductUI();
+    triggerActionPop(event, '💖');
 }
 
 function renderWishlist() {
@@ -432,6 +463,31 @@ function showNotification(message) {
     }, 2000);
 }
 
+function triggerConfetti() {
+    const layer = document.createElement('div');
+    layer.className = 'confetti-layer';
+
+    for (let i = 0; i < 38; i += 1) {
+        const piece = document.createElement('span');
+        piece.className = 'confetti-piece';
+        piece.style.left = `${Math.random() * 100}%`;
+        piece.style.setProperty('--x', `${(Math.random() - 0.5) * 220}px`);
+        piece.style.setProperty('--y', `${Math.random() * 220 + 180}px`);
+        piece.style.setProperty('--size', `${Math.random() * 10 + 8}px`);
+        piece.style.background = ['#ff7fb8', '#ffd700', '#ffffff', '#ffb6d9', '#ff9fc2'][i % 5];
+        piece.style.animationDelay = `${Math.random() * 0.08}s`;
+        layer.appendChild(piece);
+    }
+
+    document.body.appendChild(layer);
+    setTimeout(() => layer.remove(), 2400);
+}
+
+function handleCheckout() {
+    triggerConfetti();
+    showNotification('Checkout is ready! ✨');
+}
+
 // Animation keyframes
 const style = document.createElement('style');
 style.textContent = `
@@ -457,4 +513,4 @@ style.textContent = `
         }
     }
 `;
-document.head.appendChild(style);
+document.head.appendChild(style); 
